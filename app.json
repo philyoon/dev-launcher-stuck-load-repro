@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "dev-launcher-stuck-load-repro",
+    "slug": "dev-launcher-stuck-load-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.devlauncherrepro"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.example.devlauncherrepro"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "devlauncherrepro"
+  }
+}
